@@ -14,3 +14,4 @@
 ### Libraries
 
 - https://github.com/jordanbray/chess
+- https://github.com/niklasf/shakmaty
