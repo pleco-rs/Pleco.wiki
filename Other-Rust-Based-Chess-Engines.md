@@ -10,6 +10,7 @@
 ### AI Chess Engines
 
 - https://github.com/Heiaha/Weiawaga
+- https://github.com/dsekercioglu/blackmarlin#hand-crafted-evaluation
 
 ### Libraries
 
